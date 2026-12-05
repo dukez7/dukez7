@@ -1,6 +1,6 @@
-<img src="images/avatar.png" width="160" align="right" alt="Duke">
-
 # Hi, I'm Duke 👋
+
+<img src="images/avatar.png" width="160" align="right" alt="Duke">
 
 I make Discord bots for fun, whenever I have some free time. I enjoy tinkering with ideas and building things at my own pace - there's no schedule, just a hobby I like coming back to.
 
