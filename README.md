@@ -13,7 +13,6 @@ One of my projects is **[DukeTheBot](https://dukethebot.xyz)**, a free Discord b
 ## A few things I've made
 
 - **[DukeTheBot](https://dukethebot.xyz)** - a Discord bot with server-specific settings and no Administrator permission requirement.
-- **[DukeTheBot website](https://github.com/dukez7)** - a lightweight site built with HTML, CSS, and JavaScript.
 
 ## Find me
 
