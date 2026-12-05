@@ -6,6 +6,8 @@ I make Discord bots for fun, whenever I have some free time. I enjoy tinkering w
 
 One of my projects is **[DukeTheBot](https://dukethebot.xyz)**, a free Discord bot with music, spam protection, image background removal, Valorant stats, giveaways, and more.
 
+<br clear="right">
+
 
 
 ## A few things I've made
