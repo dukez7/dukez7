@@ -1,15 +1,15 @@
-<img src="images/avatar.png" width="120" align="right" alt="Duke">
+<img src="images/avatar.png" width="160" align="right" alt="Duke">
 
 # Hi, I'm Duke 👋
 
-I make Discord bots for fun, whenever I have some free time. I enjoy tinkering with ideas and building things at my own pace—there's no schedule, just a hobby I like coming back to.
+I make Discord bots for fun, whenever I have some free time. I enjoy tinkering with ideas and building things at my own pace - there's no schedule, just a hobby I like coming back to.
 
 One of my projects is **[DukeTheBot](https://dukethebot.xyz)**, a free Discord bot with music, spam protection, image background removal, Valorant stats, giveaways, and more.
 
 ## A few things I've made
 
-- **[DukeTheBot](https://dukethebot.xyz)** — a Discord bot with server-specific settings and no Administrator permission requirement.
-- **[DukeTheBot website](https://github.com/dukez7)** — a lightweight site built with HTML, CSS, and JavaScript.
+- **[DukeTheBot](https://dukethebot.xyz)** - a Discord bot with server-specific settings and no Administrator permission requirement.
+- **[DukeTheBot website](https://github.com/dukez7)** - a lightweight site built with HTML, CSS, and JavaScript.
 
 ## Find me
 
