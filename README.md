@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Duke 👋
 
-<!--
-**dukez7/dukez7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build Discord bots and web projects. My current project is **DukeTheBot** — a free Discord bot with music, spam protection, image background removal, Valorant stats, giveaways, and more.
 
-Here are some ideas to get you started:
+## 🛠️ What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[DukeTheBot](https://dukethebot.xyz)** — a Discord bot with server-specific settings and no Administrator permission requirement.
+- **[DukeTheBot website](https://github.com/dukez7)** — a lightweight static site built with HTML, CSS, and JavaScript, deployed with GitHub Pages.
+
+## ✨ DukeTheBot features
+
+- 🎵 Music playback
+- 🛡️ Honeypot spam catching with DM appeals
+- ✂️ Image background removal for emojis and stickers
+- 🎮 Valorant stats
+- 🎉 Giveaways
+- 🐱 Cat and dog pictures
+
+## 📫 Find me
+
+- GitHub: [@dukez7](https://github.com/dukez7)
+- Website: [dukethebot.xyz](https://dukethebot.xyz)
