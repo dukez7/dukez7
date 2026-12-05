@@ -13,7 +13,7 @@ One of my projects is **[DukeTheBot](https://dukethebot.xyz)**, a free Discord b
 ## A few things I've made
 
 - **[DukeTheBot](https://dukethebot.xyz)** - a Discord bot with server-specific settings and no Administrator permission requirement.
-- **[AutoRedeemGiftCodeDF](https://github.com/dukez7/AutoRedeemGiftCode)** - an extension to redeem giftcode DF automatically.
+- **[AutoRedeemGiftCodeDF](https://github.com/dukez7/AutoRedeemGiftCode)** - browser extension to redeem giftcode DF automatically.
 
 ## Find me
 
