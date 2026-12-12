@@ -131,8 +131,8 @@ add(spans(PX, y + 48, 14, [('FR', '$ ls ~/projects', MUTED), ('FR', "   # a few 
 
 CARDS = [
     ('dukethebot', 'https://dukethebot.xyz', 'DukeTheBot', 'A Discord bot with server-specific settings and no Administrator permission requirement.'),
-    ('tui-firefox', 'https://github.com/dukez7/tui-firefox', 'TUI Firefox', 'A text-based user interface for Firefox.'),
-    ('minigame-arena', 'https://minigame-arena.dukethebot.xyz', 'MiniGame Arena', 'Web browser minigame host to play with friends.'),
+    ('cyan-mono-tui-new-tab', 'https://github.com/dukez7/cyan-mono-tui-new-tab', 'Cyan Mono TUI New Tab', 'A text-based user interface for Firefox.'),
+    ('minigame-arena', 'https://minigame-arena.dukethebot.xyz', 'MiniGame Arena', 'Knockout tournaments of browser minigames. Friends join with a room code and the slowest players drop out each round.'),
     ('autoredeem', 'https://github.com/dukez7/AutoRedeemGiftCode', 'AutoRedeemGiftCodeDF', 'Browser extension to redeem giftcode DF automatically.'),
     ('cyan-mono', 'https://github.com/dukez7/cyan-mono', 'Cyan Mono', 'Flat dark VS Code theme with a cyan accent, built on Dark Modern.'),
 ]
